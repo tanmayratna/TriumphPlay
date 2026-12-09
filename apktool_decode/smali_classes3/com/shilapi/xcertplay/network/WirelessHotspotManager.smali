@@ -1,0 +1,98 @@
+.class public interface abstract Lcom/shilapi/xcertplay/network/WirelessHotspotManager;
+.super Ljava/lang/Object;
+.source "WirelessHotspotManager.kt"
+
+# interfaces
+.implements Ljava/io/Closeable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/shilapi/xcertplay/network/WirelessHotspotManager$DefaultImpls;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u000e\n\u0000\u0008f\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H&J\u0008\u0010\u0006\u001a\u00020\u0007H\u0016J\u0008\u0010\u0008\u001a\u00020\u0007H\u0016J\u0008\u0010\t\u001a\u00020\nH\u0016\u00a8\u0006\u000b\u00c0\u0006\u0003"
+    }
+    d2 = {
+        "Lcom/shilapi/xcertplay/network/WirelessHotspotManager;",
+        "Ljava/io/Closeable;",
+        "start",
+        "Lcom/shilapi/xcertplay/network/WirelessHotspotInfo;",
+        "timeoutMillis",
+        "",
+        "validateReady",
+        "",
+        "onCarPlayConfirmed",
+        "connectionDiagnosticSnapshot",
+        "",
+        "shared"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public static synthetic access$connectionDiagnosticSnapshot$jd(Lcom/shilapi/xcertplay/network/WirelessHotspotManager;)Ljava/lang/String;
+    .locals 0
+
+    .line 39
+    invoke-super {p0}, Lcom/shilapi/xcertplay/network/WirelessHotspotManager;->connectionDiagnosticSnapshot()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic access$onCarPlayConfirmed$jd(Lcom/shilapi/xcertplay/network/WirelessHotspotManager;)V
+    .locals 0
+
+    .line 39
+    invoke-super {p0}, Lcom/shilapi/xcertplay/network/WirelessHotspotManager;->onCarPlayConfirmed()V
+
+    return-void
+.end method
+
+.method public static synthetic access$validateReady$jd(Lcom/shilapi/xcertplay/network/WirelessHotspotManager;)V
+    .locals 0
+
+    .line 39
+    invoke-super {p0}, Lcom/shilapi/xcertplay/network/WirelessHotspotManager;->validateReady()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public connectionDiagnosticSnapshot()Ljava/lang/String;
+    .locals 0
+
+    .line 53
+    const-string p0, "association=not_exposed"
+
+    return-object p0
+.end method
+
+.method public onCarPlayConfirmed()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public abstract start(J)Lcom/shilapi/xcertplay/network/WirelessHotspotInfo;
+.end method
+
+.method public validateReady()V
+    .locals 0
+
+    return-void
+.end method

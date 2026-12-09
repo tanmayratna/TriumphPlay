@@ -1,0 +1,46 @@
+.class public final synthetic Lcom/shilapi/xcertplay/CarPlayHostActivity$$ExternalSyntheticLambda49;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public final synthetic f$0:I
+
+.field public final synthetic f$1:Lcom/shilapi/xcertplay/CarPlayHostActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(ILcom/shilapi/xcertplay/CarPlayHostActivity;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lcom/shilapi/xcertplay/CarPlayHostActivity$$ExternalSyntheticLambda49;->f$0:I
+
+    iput-object p2, p0, Lcom/shilapi/xcertplay/CarPlayHostActivity$$ExternalSyntheticLambda49;->f$1:Lcom/shilapi/xcertplay/CarPlayHostActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    iget v0, p0, Lcom/shilapi/xcertplay/CarPlayHostActivity$$ExternalSyntheticLambda49;->f$0:I
+
+    iget-object p0, p0, Lcom/shilapi/xcertplay/CarPlayHostActivity$$ExternalSyntheticLambda49;->f$1:Lcom/shilapi/xcertplay/CarPlayHostActivity;
+
+    check-cast p1, Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;
+
+    invoke-static {v0, p0, p1}, Lcom/shilapi/xcertplay/CarPlayHostActivity;->createStatusReporter$lambda$438(ILcom/shilapi/xcertplay/CarPlayHostActivity;Lcom/shilapi/xcertplay/orchestration/CarPlayStatus;)Lkotlin/Unit;
+
+    move-result-object p0
+
+    return-object p0
+.end method

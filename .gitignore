@@ -1,0 +1,27 @@
+# --- Secrets: never track these, anywhere, ever ---
+apktool_decode/assets/offline-mfi/
+keystore/
+keystore.properties
+local.properties
+
+# app/build.gradle.kts currently has the keystore password hardcoded in plaintext.
+# Excluded until that's moved out to keystore.properties - see Claude's note.
+# Once fixed, delete this line and the file will be tracked normally.
+app/build.gradle.kts
+
+# --- Build output / regenerable junk, not source ---
+build/
+.gradle/
+.idea/
+.DS_Store
+builds/
+Claude outputs/
+jadx_out/
+triumph_play_unsigned.apk
+mac_manifest.txt
+mac_manifest_hash.txt
+*.apk
+*.idsig
+
+# Contains the keystore password in plain notes - excluded for now.
+HANDOFF.md
